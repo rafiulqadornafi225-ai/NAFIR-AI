@@ -1,0 +1,11 @@
+{
+  "name": "Remix: NAFIGPT",
+  "description": "Nafi GPT - Multilingual AI assistant with sweet female voice calls, lifetime chat history, Gmail verification, photo capture, file research, and MCQ quiz builder.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
